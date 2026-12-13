@@ -49,10 +49,12 @@
 - https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Outcomes-10-01-2013-to-05-05-/9t4d-g238/about_data
 - https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes-10-01-2013-to-05-05-2/wter-evkm/about_data
 
-## İlk Yöntem
+## Kullanılan Yöntemler
 
 - Logistic Regression
 - Decision Tree
+- Gradient Boosting
+- Random Forest
 
 ## Ekip ve Roller
 
