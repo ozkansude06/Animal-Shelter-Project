@@ -74,7 +74,6 @@ modeller = {
     "Lojistik Regresyon": joblib.load("models/logistic_regression.pkl"),
     "Karar Ağacı": joblib.load("models/decision_tree.pkl"),
     "Rastgele Orman": joblib.load("models/random_forest.pkl"),
-    "K-En Yakın Komşu": joblib.load("models/knn.pkl"),
     "Gradient Boosting": joblib.load("models/gradient_boosting.pkl")
 }
 
