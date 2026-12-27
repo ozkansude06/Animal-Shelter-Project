@@ -2,6 +2,8 @@
 import streamlit as st
 import pandas as pd
 import joblib
+import os
+import gdown
 
 st.set_page_config(
     page_title="Hayvan Sahiplendirme Tahmini",
@@ -16,7 +18,14 @@ st.write(
 )
 
 # Eğitim verisini yükle
-egitim_verisi = pd.read_csv("model_verisi.csv")
+DOSYA_YOLU = "model_verisi.csv"
+DOSYA_ID = "1emAge-9FVu7wAA96sl583ccGt06aJPwh"
+
+if not os.path.exists(DOSYA_YOLU):
+    url = f"https://drive.google.com/uc?id={DOSYA_ID}"
+    gdown.download(url, DOSYA_YOLU, quiet=False)
+
+egitim_verisi = pd.read_csv(DOSYA_YOLU)
 ozellik_sutunlari = egitim_verisi.drop(
     "Adoption", axis=1
 ).columns
